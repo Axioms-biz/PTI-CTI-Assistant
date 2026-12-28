@@ -6,3 +6,8 @@
 !/pt-*.png
 !/PTI.ico
 !/requirements.txt
+!/README.md
+!/docs/
+!/docs/preview/
+!/docs/preview/*.png
+!/docs/preview/*.gif
