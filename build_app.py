@@ -13,7 +13,7 @@ def snapshot():
     return {p: p.stat().st_mtime_ns for p in root.iterdir() if p.suffix in (".py", ".png", ".frames", ".ico", ".txt", ".pyw") and p.is_file()}
 
 def build():
-    command = [sys.executable, "-m", "PyInstaller", "--onefile", "--windowed", "--noconfirm", "--log-level", "WARN", "--icon", "PTI.ico", "--name", name[:-4], "--specpath", "build", "--distpath", "build/dist"]
+    command = [sys.executable, "-m", "PyInstaller", "--onefile", "--windowed", "--noconfirm", "--log-level", "WARN", "--icon", str(root / "PTI.ico"), "--name", name[:-4], "--specpath", "build", "--distpath", "build/dist"]
     for asset in assets:
         command.extend(["--add-data", str(root / asset) + os.pathsep + "."])
     subprocess.run(command + ["pti_cti_assistant.py"], check=True)
