@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/*.py
+!/*.cmd
+!/*.frames
+!/pt-*.png
+!/PTI.ico
+!/requirements.txt
